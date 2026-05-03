@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MTH22 | MATTHIAS</title>
+
+<style>
+
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #f2f2f2;
+  background: radial-gradient(circle at top, #2b2b2b 0%, #171717 45%, #0f0f0f 100%);
+  letter-spacing: 0.5px;
+}
+
+/* grain / film texture */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("https://www.transparenttextures.com/patterns/black-paper.png");
+  opacity: 0.10;
+  pointer-events: none;
+}
+
+/* ===== HEADER ===== */
+header {
+  text-align: center;
+  padding: 110px 20px 50px;
+}
+
+header h1 {
+  font-size: 64px;
+  letter-spacing: 14px;
+  margin: 0;
+  font-weight: 800;
+}
+
+header h2 {
+  font-size: 16px;
+  letter-spacing: 8px;
+  margin-top: 14px;
+  color: #cfcfcf;
+}
+
+header p {
+  margin-top: 18px;
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #9a9a9a;
+}
+
+/* ===== MANIFEST ===== */
+.manifest {
+  max-width: 520px;
+  margin: 25px auto 0;
+  text-align: center;
+  color: #8c8c8c;
+  font-size: 12px;
+  line-height: 1.6;
+  letter-spacing: 2px;
+}
+
+/* ===== GRID ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  padding: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* IMAGE WRAP (NUMBERS) */
+.img-wrap {
+  position: relative;
+}
+
+/* numeracja jak lookbook */
+.img-wrap span {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 10px;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 2px;
+}
+
+/* IMAGES */
+.img-wrap img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+
+  filter: grayscale(35%) contrast(1.1);
+  transition: 0.5s ease;
+
+  border-radius: 6px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.45);
+
+  cursor: pointer;
+}
+
+.img-wrap img:hover {
+  filter: grayscale(0%) contrast(1.2);
+  transform: scale(1.03);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 42px;
+    letter-spacing: 8px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MTH22</h1>
+  <h2>MATTHIAS</h2>
+  <p>built, not given.</p>
+
+  <p class="manifest">
+    A visual archive of discipline, identity and form.
+  </p>
+</header>
+
+<div class="grid">
+
+  <div class="img-wrap">
+    <span>01</span>
+    <img src="img/1.jpg" />
+  </div>
+
+  <div class="img-wrap">
+    <span>02</span>
+    <img src="img/2.jpg" />
+  </div>
+
+  <div class="img-wrap">
+    <span>03</span>
+    <img src="img/3.jpg" />
+  </div>
+
+  <div class="img-wrap">
+    <span>04</span>
+    <img src="img/4.jpg" />
+  </div>
+
+  <div class="img-wrap">
+    <span>05</span>
+    <img src="img/5.jpg" />
+  </div>
+
+  <div class="img-wrap">
+    <span>06</span>
+    <img src="img/6.jpg" />
+  </div>
+
+</div>
+
+</body>
+</html>
